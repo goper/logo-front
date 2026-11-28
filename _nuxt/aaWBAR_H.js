@@ -1,0 +1,1 @@
+import{j as n}from"./CpkWvrkz.js";import{E as o}from"./CDGyhhT0.js";import{a8 as a,L as f}from"./siLK7P5E.js";function i(){const t=a();function e(r){const s=n(f,r);t.push(s?`${o}?from=concept`:o)}return{openInEditor:e}}export{i as u};
